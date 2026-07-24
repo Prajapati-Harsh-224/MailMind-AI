@@ -1,0 +1,38 @@
+# ============================================================
+# .streamlit/config.toml
+# MailMind AI — Streamlit Theme & Server Configuration
+#
+# This file is read by Streamlit before any Python code runs.
+# It sets the global theme tokens, layout mode, and server
+# settings for both local development and cloud deployment.
+# ============================================================
+
+[theme]
+# Dark, sophisticated color palette inspired by modern SaaS tools
+# Primary accent: Electric indigo — used for buttons, highlights
+# Background: Near-black with a slight blue undertone
+# Secondary background: Slightly lighter for cards and sidebars
+
+base                   = "dark"
+primaryColor           = "#4F8EF7"
+backgroundColor        = "#0D1117"
+secondaryBackgroundColor = "#161B22"
+textColor              = "#E6EDF3"
+font                   = "sans serif"
+
+[server]
+# headless = true is required for Streamlit Cloud / Docker deployments
+headless     = true
+port         = 8501
+# enableCORS must be false for local OAuth redirects to work correctly
+enableCORS   = false
+# Disable XSRF protection only for local OAuth; re-enable in hardened production
+enableXsrfProtection = false
+
+[browser]
+# Prevents Streamlit from opening a new tab automatically on run
+gatherUsageStats = false
+
+[runner]
+# Ensures the app doesn't cache secrets unexpectedly between reruns
+magicEnabled = true

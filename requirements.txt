@@ -1,0 +1,35 @@
+# ============================================================
+# MailMind AI — Python Dependencies
+# ============================================================
+# Install with:  pip install -r requirements.txt
+# ============================================================
+
+# ── Streamlit core ────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── Google Auth & Gmail API ───────────────────────────────────
+google-api-python-client>=2.130.0
+google-auth>=2.29.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.2.0
+
+# ── Groq LLM ─────────────────────────────────────────────────
+groq>=0.9.0
+
+# ── Email parsing ─────────────────────────────────────────────
+beautifulsoup4>=4.12.0
+
+# ── Environment variables ─────────────────────────────────────
+python-dotenv>=1.0.0
+
+# ── AgGrid inbox table ────────────────────────────────────────
+streamlit-aggrid>=0.3.4
+
+# ── Data manipulation (required by AgGrid) ────────────────────
+pandas>=2.0.0
+
+# ── HTTP requests (for userinfo endpoint) ─────────────────────
+requests>=2.31.0
+
+# ── HTML parser backend for BeautifulSoup ─────────────────────
+lxml>=5.0.0
